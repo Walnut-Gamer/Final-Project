@@ -6,11 +6,11 @@
 |---|---|
 | Project title | [Title] |
 | Project ID | [Website project ID] |
-| School year | [YYYY–YYYY] |
-| Team lead | [Name] |
-| Team members | [Names] |
-| Engine / tools | [Tools used] |
-| Target platform | [Windows / macOS / Other] |
+| School year | 2026-2027 |
+| Team lead | Chanreaksmey Tun |
+| Team members | Sina Pha, SokLyly Chea, Putteareak Mut |
+| Engine / tools | Unity Engine |
+| Target platform | Windows, macOS  |
 | Build version | [Version] |
 | Repository | [URL] |
 | Playable build | [URL] |
